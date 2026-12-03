@@ -3,7 +3,7 @@
     [
       "title" => "HTML",
       "description" => "Learn how to structure webpages using HTML elements and semantic tags.",
-      "image" => "HTML.jpg",
+      "image" => "audio, img/HTML.jpg",
       "alt" => "HTML",
       "category" => [
         "titleLen" => 4,
@@ -13,7 +13,7 @@
     [
       "title" => "CSS",
       "description" => "Learn how to style webpages using colors, layouts, fonts and responsive design.",
-      "image" => "css.jpg",
+      "image" => "audio, img/css.jpg",
       "alt" => "Css image",
       "category" => [
         "titleLen" => 3,
@@ -23,7 +23,7 @@
     [
       "title" => "Javascript",
       "description" => "Learn how to make webpages interactive using JavaScript programming.",
-      "image" => "java.jpg",
+      "image" => "audio, img/java.jpg",
       "alt" => "JavaScript image",
       "category" => 
       [
@@ -34,7 +34,7 @@
     [
       "title" => "Python",
       "description" => "Learn Python basics, variables, loops and programming concepts.",
-      "image" => "Python.jpg",
+      "image" => "audio, img/Python.jpg",
       "alt" => "Python image",
       "category" => [
         "titleLen" => 6,
@@ -42,3 +42,5 @@
       "BeginnerCourses" => "Intermediate"
     ]]
     ?>
+
+    

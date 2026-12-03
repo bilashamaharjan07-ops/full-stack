@@ -31,7 +31,7 @@ require_once 'function.php';
 
     <section class="hero">
         <figure>
-            <img src="LearnIT.jpg" class="hero-img" alt="hero">
+            <img src="audio, img/LearnIT.jpg" class="hero-img" alt="hero">
         </figure>
 
         <div class="hero-text">
@@ -87,7 +87,7 @@ require_once 'function.php';
 
                 <figure>
                     <video controls width="100%">
-                        <source src="Vid.mp4" type="video/mp4">
+                        <source src="audio, img/Vid.mp4" type="video/mp4">
                         Your browser does not support video.
                     </video>
 
@@ -98,7 +98,7 @@ require_once 'function.php';
                 <p>Listen to an audio learning resource.</p>
 
                 <audio controls>
-                    <source src="audio.mp3" type="audio/mpeg">
+                    <source src="audio, img/audio.mp3" type="audio/mpeg">
                     Your browser does not support audio.
                 </audio>
 
